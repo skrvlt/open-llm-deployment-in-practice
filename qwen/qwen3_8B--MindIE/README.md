@@ -1,6 +1,6 @@
 # 昇腾 310P（Atlas 300I Pro）单卡部署 Qwen3-8B（MindIE）+ BGE 向量服务实录
 
-> 本目录是 [Open Model Deployment in Practice](../../README.md) 的 **qwen / qwen3_8B--MindIE** 分册。
+> 本目录是 [Open LLM Deployment in Practice](../../README.md) 的 **qwen / qwen3_8B--MindIE** 分册。
 
 > 一份**完全实战**的部署笔记：硬件选型 → 模型/引擎/版本选择 → 踩坑 → 成功上线 → 运维与排障。
 > 面向：手里有 Atlas 300I Pro / 300I Duo（310P3，21.5–24GB）、要在**离线内网**跑 7–9B 级 LLM + 向量检索的工程师。
