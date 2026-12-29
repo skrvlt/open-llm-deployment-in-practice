@@ -1,0 +1,1 @@
+62861652cf0faa6dcf0b5e50a1a07a57fd34f7dca29548210faffd1a4018ecdd  mindie-2.3.0-300I-Duo-arm64.tar

@@ -1,0 +1,7 @@
+image,threads,single_sentence_ms,batch16_ms,batch16_per_item_ms
+mindie,8,5866.7,7796.5,487.3
+mindie,16,6261.3,7963.4,497.7
+mindie,48,6013.2,7279.1,454.9
+vllm,8,875.9,33916.3,2119.8
+vllm,16,931.2,34799.0,2174.9
+vllm,48,901.7,33436.2,2089.8
