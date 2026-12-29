@@ -1,19 +1,19 @@
-# Open Model Deployment in Practice（开源模型部署实战）
+# Open LLM Deployment in Practice（开源大模型部署实战）
 
-> Practical, reproducible deployment notes for open-source models on real hardware —
+> Practical, reproducible deployment notes for open LLMs on real hardware —
 > written from hands-on experience, with every pitfall included.
 > 面向真实硬件的开源模型部署实战记录：选型 → 部署 → 踩坑 → 排障 → 运维，全部来自实测。
 
 ## 这个仓库是什么
 
-面向**离线内网 + 专用加速卡**的真实部署场景，每个子目录是一次"模型 + 推理引擎"配对的完整实录：
+面向**离线内网 + 专用加速卡**的真实部署场景，每个子目录是一次"开源 LLM + 推理引擎"配对的完整实录：
 硬件约束分析、模型/量化/引擎/版本选型、可复现部署脚本、**所有踩过的坑（现象→根因→解决→预防）**、
 排障速查、运维 SOP、性能与精度数据。
 
 ## 目录结构
 
 ```
-open-model-deployment-in-practice/
+open-llm-deployment-in-practice/
 ├── README.md                    ← 本文件（总索引）
 ├── LICENSE
 ├── .gitignore
